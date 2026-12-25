@@ -37,10 +37,20 @@ OUT_DIR = ROOT_DIR / "assets" / "contributions"
 
 
 def load_font(name: str, size: int) -> ImageFont.FreeTypeFont:
-    for p in (Path("C:/Windows/Fonts") / name, Path("C:/Windows/Fonts/consola.ttf")):
+    is_mono = "consola" in name.lower()
+    linux_fallback = (
+        "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
+        if is_mono
+        else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+    )
+    for p in (
+        Path("C:/Windows/Fonts") / name,
+        Path("C:/Windows/Fonts/consola.ttf"),
+        Path(linux_fallback),
+    ):
         if p.exists():
             return ImageFont.truetype(str(p), size)
-    return ImageFont.load_default()
+    return ImageFont.load_default(size=size)
 
 
 FONT_H1 = load_font("bahnschrift.ttf", 26)

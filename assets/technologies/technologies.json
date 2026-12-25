@@ -1,0 +1,264 @@
+{
+  "technologies": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/python.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "Aura-Robotics"
+      ]
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/cpp.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg",
+      "verified_repos": [
+        "RepairLens"
+      ]
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/c.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg",
+      "verified_repos": [
+        "RepairLens"
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/typescript.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+      "verified_repos": [
+        "Aura-Robotics",
+        "BiharEduConnect",
+        "consultingarena",
+        "Rank-Predictor"
+      ]
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/javascript.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+      "verified_repos": [
+        "Aura-Robotics",
+        "BiharEduConnect",
+        "Krishi-Mitra",
+        "MY-Portfolio"
+      ]
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/dart.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "EcosortAi",
+        "SchemeSaathi"
+      ]
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "category": "Programming Languages",
+      "icon": "assets/technologies/icons/kotlin.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "EcosortAi",
+        "SchemeSaathi",
+        "Chaisecrorepati"
+      ]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Frontend Engineering",
+      "icon": "assets/technologies/icons/react.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+      "verified_repos": [
+        "Aura-Robotics",
+        "BiharEduConnect",
+        "consultingarena"
+      ]
+    },
+    {
+      "id": "html",
+      "name": "HTML5",
+      "category": "Frontend Engineering",
+      "icon": "assets/technologies/icons/html.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
+      "verified_repos": [
+        "Aura-Robotics",
+        "BiharEduConnect",
+        "MY-Portfolio",
+        "consultingarena"
+      ]
+    },
+    {
+      "id": "css",
+      "name": "CSS3",
+      "category": "Frontend Engineering",
+      "icon": "assets/technologies/icons/css.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg",
+      "verified_repos": [
+        "Aura-Robotics",
+        "BiharEduConnect",
+        "MY-Portfolio",
+        "SmartKitchen"
+      ]
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "category": "Mobile Development",
+      "icon": "assets/technologies/icons/flutter.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "EcosortAi",
+        "SchemeSaathi"
+      ]
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "Backend Engineering",
+      "icon": "assets/technologies/icons/fastapi.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "Aura-Robotics"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "Backend Engineering",
+      "icon": "assets/technologies/icons/nodejs.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+      "verified_repos": [
+        "Aura-Robotics",
+        "BiharEduConnect",
+        "consultingarena",
+        "MY-Portfolio"
+      ]
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "category": "Backend Engineering",
+      "icon": "assets/technologies/icons/express.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg",
+      "verified_repos": [
+        "BiharEduConnect"
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini API",
+      "category": "Artificial Intelligence",
+      "icon": "assets/technologies/icons/gemini.png",
+      "source_url": "https://cdn.simpleicons.org/googlegemini/8E75B2",
+      "verified_repos": [
+        "RepairLens",
+        "EcosortAi"
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "category": "Databases and Cloud",
+      "icon": "assets/technologies/icons/postgresql.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "consultingarena"
+      ]
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "Databases and Cloud",
+      "icon": "assets/technologies/icons/supabase.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg",
+      "verified_repos": [
+        "RepairLens",
+        "EcosortAi",
+        "consultingarena"
+      ]
+    },
+    {
+      "id": "firebase",
+      "name": "Firebase",
+      "category": "Databases and Cloud",
+      "icon": "assets/technologies/icons/firebase.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg",
+      "verified_repos": [
+        "BiharEduConnect"
+      ]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "category": "Databases and Cloud",
+      "icon": "assets/technologies/icons/mongodb.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg",
+      "verified_repos": [
+        "BiharEduConnect"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Developer Tools",
+      "icon": "assets/technologies/icons/git.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+      "verified_repos": [
+        "Aryankashyapnit (local .git)"
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "Developer Tools",
+      "icon": "assets/technologies/icons/github.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+      "verified_repos": [
+        "Aryankashyapnit (22 public repos)"
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "Developer Tools",
+      "icon": "assets/technologies/icons/docker.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+      "verified_repos": [
+        "RepairLens"
+      ]
+    },
+    {
+      "id": "cmake",
+      "name": "CMake",
+      "category": "Developer Tools",
+      "icon": "assets/technologies/icons/cmake.png",
+      "source_url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg",
+      "verified_repos": [
+        "RepairLens"
+      ]
+    }
+  ]
+}

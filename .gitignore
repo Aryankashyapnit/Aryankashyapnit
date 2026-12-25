@@ -1,0 +1,16 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local MP4 previews & temporary build outputs
+**/preview/
+**/*.mp4
+dist/
+dist_analytics/
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db

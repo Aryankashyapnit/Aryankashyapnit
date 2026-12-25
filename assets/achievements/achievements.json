@@ -1,0 +1,32 @@
+{
+  "title": "ACHIEVEMENT VAULT",
+  "subtitle": "Beyond the code — leadership, strategy and innovation.",
+  "achievements": [
+    {
+      "id": "chess",
+      "title": "CHESS CHAMPION",
+      "subtitle": "First Place — NIT Agartala",
+      "secondary_title": "INTER NIT CHESS",
+      "secondary_subtitle": "Qualified to Participate",
+      "gif": "assets/achievements/chess.gif"
+    },
+    {
+      "id": "leadership",
+      "title": "TECHNICAL LEAD",
+      "subtitle": "Consulting Club — NIT Agartala",
+      "gif": "assets/achievements/leadership.gif"
+    },
+    {
+      "id": "entrepreneurship",
+      "title": "ENTREPRENEURSHIP & INNOVATION",
+      "subtitle": "E-Cell — NIT Agartala",
+      "gif": "assets/achievements/entrepreneurship.gif"
+    },
+    {
+      "id": "education",
+      "title": "NATIONAL INSTITUTE OF TECHNOLOGY AGARTALA",
+      "subtitle": "B.Tech — Computer Science and Engineering",
+      "gif": "assets/achievements/education.gif"
+    }
+  ]
+}

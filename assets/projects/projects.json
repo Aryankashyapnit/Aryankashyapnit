@@ -1,0 +1,78 @@
+{
+  "section_title": "SELECTED ENGINEERING PROJECTS",
+  "section_subtitle": "From ideas to working systems.",
+  "projects": [
+    {
+      "id": "repairlens",
+      "name": "RepairLens",
+      "flagship": true,
+      "repo_url": "https://github.com/Aryankashyapnit/RepairLens",
+      "description": "AI-powered universal electrical and electronic device diagnostics combining multimodal vision, a C++17 diagnostic engine, and safety-first troubleshooting.",
+      "stack": ["Flutter", "Dart", "Python", "FastAPI", "C++17", "CMake", "PostgreSQL", "Docker", "Gemini API"],
+      "evidence": "267 files; engine/CMakeLists.txt, backend/requirements.txt, backend/Dockerfile, pubspec.yaml",
+      "visual_type": "conceptual_visualization",
+      "gif": "assets/projects/repairlens.gif",
+      "png": "assets/projects/repairlens.png"
+    },
+    {
+      "id": "aura-robotics",
+      "name": "AURA Robotics",
+      "flagship": false,
+      "repo_url": "https://github.com/Aryankashyapnit/Aura-Robotics",
+      "description": "Interactive 3D humanoid robotics workstation (AURA MK-03) with 35-DOF articulation, DLS inverse kinematics, Rapier 3D physics, synthetic vision, and MuJoCo bridge.",
+      "stack": ["TypeScript", "React", "Python", "FastAPI", "JavaScript"],
+      "evidence": "186 files; package.json, backend/requirements.txt, CI workflow",
+      "visual_type": "conceptual_visualization",
+      "gif": "assets/projects/aura-robotics.gif",
+      "png": "assets/projects/aura-robotics.png"
+    },
+    {
+      "id": "ecosort-ai",
+      "name": "EcoSort AI",
+      "flagship": false,
+      "repo_url": "https://github.com/Aryankashyapnit/EcosortAi",
+      "description": "Android-first Flutter application for AI waste segregation, manual item classification, local scan logging, and safe disposal guidance.",
+      "stack": ["Flutter", "Dart", "Kotlin", "Gemini API", "Supabase"],
+      "evidence": "85 files; pubspec.yaml, android/app/build.gradle.kts",
+      "visual_type": "conceptual_visualization",
+      "gif": "assets/projects/ecosort-ai.gif",
+      "png": "assets/projects/ecosort-ai.png"
+    },
+    {
+      "id": "schemesaathi",
+      "name": "SchemeSaathi",
+      "flagship": false,
+      "repo_url": "https://github.com/Aryankashyapnit/SchemeSaathi",
+      "description": "Government scheme eligibility and application navigator that matches user profiles to relevant schemes, explains criteria, and generates document checklists.",
+      "stack": ["Flutter", "Dart", "Kotlin"],
+      "evidence": "74 files; pubspec.yaml, android/app/build.gradle.kts, submission/README.md",
+      "visual_type": "conceptual_visualization",
+      "gif": "assets/projects/schemesaathi.gif",
+      "png": "assets/projects/schemesaathi.png"
+    },
+    {
+      "id": "consulto",
+      "name": "CONSULTO",
+      "flagship": false,
+      "repo_url": "https://github.com/Aryankashyapnit/consultingarena",
+      "description": "Gamified campus consulting case interview simulation platform for NIT Agartala with interactive case navigation, quizzes, and live leaderboard.",
+      "stack": ["TypeScript", "React", "PostgreSQL", "Supabase", "Node.js"],
+      "evidence": "113 files; package.json, PLpgSQL schema, README.md",
+      "visual_type": "conceptual_visualization",
+      "gif": "assets/projects/consulto.gif",
+      "png": "assets/projects/consulto.png"
+    },
+    {
+      "id": "my-portfolio",
+      "name": "Creative Editorial Portfolio V4",
+      "flagship": false,
+      "repo_url": "https://github.com/Aryankashyapnit/MY-Portfolio",
+      "description": "Interactive 3D orbital work wheel, tactile retro cassette player, deep-dive case study overlays, and seamless Day/Night theme transitions.",
+      "stack": ["JavaScript", "HTML5", "CSS3", "Node.js"],
+      "evidence": "2318 files; package.json, verified screenshots in assets/",
+      "visual_type": "verified_screenshots",
+      "gif": "assets/projects/my-portfolio.gif",
+      "png": "assets/projects/my-portfolio.png"
+    }
+  ]
+}

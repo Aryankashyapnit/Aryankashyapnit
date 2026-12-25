@@ -165,18 +165,15 @@ AI-powered universal electrical and electronic device diagnostics combining mult
 </p>
 
 <p align="center">
-  <img src="assets/analytics/mission-control.gif" alt="GitHub Mission Control — Verified public GitHub statistics" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/analytics/mission-control.gif" alt="GitHub Mission Control — Verified public GitHub statistics" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/analytics/language-distribution.svg" alt="Language Distribution across non-fork public repositories" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/analytics/language-distribution.svg" alt="Language Distribution across non-fork public repositories" width="100%" />
 </p>
 
 ### Contribution Snake & Arcade
 
-> Automated workflows (`.github/workflows/snake.yml` and `.github/workflows/pacman.yml`) are configured to publish light/dark SVGs to the `output` branch. Once the first GitHub Actions run completes, enable the `<picture>` embeds below.
-
-<!--
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/github-contribution-grid-snake-dark.svg" />
@@ -184,6 +181,7 @@ AI-powered universal electrical and electronic device diagnostics combining mult
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/pacman-contribution-graph-dark.svg" />
@@ -191,10 +189,9 @@ AI-powered universal electrical and electronic device diagnostics combining mult
     <img alt="GitHub Contribution Pac-Man" src="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/pacman-contribution-graph-dark.svg" width="100%" />
   </picture>
 </p>
--->
 
 <p align="center">
-  <img src="assets/contributions/contribution-city.gif" alt="3D Contribution City — Isometric skyline from daily GitHub contributions" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aryankashyapnit/Aryankashyapnit/output/contributions/contribution-city.gif" alt="3D Contribution City — Isometric skyline from daily GitHub contributions" width="100%" />
 </p>
 
 <p align="center">

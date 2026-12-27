@@ -1,8 +1,8 @@
 {
   "username": "Aryankashyapnit",
   "status": "ok",
-  "fetched_at_utc": "2026-12-26 06:25 UTC",
-  "period": "2025-12-27 to 2026-12-26",
+  "fetched_at_utc": "2026-12-27 06:16 UTC",
+  "period": "2025-12-28 to 2026-12-27",
   "timezone": "UTC",
   "public_repos": 25,
   "total_stars": 16,
@@ -11,7 +11,7 @@
   "total_contributions": 333,
   "restricted_contributions": 0,
   "contribution_scope": "Public contributions only (UTC)",
-  "current_streak": 3,
+  "current_streak": 0,
   "longest_streak": 13,
   "languages": [
     {
@@ -103,7 +103,7 @@
     {
       "name": "Aryankashyapnit",
       "stars": 0,
-      "pushed_at": "2026-12-26T05:47:23Z",
+      "pushed_at": "2026-12-27T05:38:26Z",
       "primary_language": "Python"
     },
     {
@@ -132,45 +132,6 @@
     }
   ],
   "calendar_weeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-21",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-22",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-23",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-24",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-25",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-26",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        },
-        {
-          "date": "2025-12-27",
-          "contributionCount": 0,
-          "contributionLevel": "NONE"
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -2194,6 +2155,15 @@
         },
         {
           "date": "2026-12-26",
+          "contributionCount": 0,
+          "contributionLevel": "NONE"
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-27",
           "contributionCount": 0,
           "contributionLevel": "NONE"
         }
